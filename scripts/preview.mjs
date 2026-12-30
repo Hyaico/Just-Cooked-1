@@ -4,9 +4,10 @@
 //   node scripts/preview.mjs 8080       -> pick a port
 //
 // Mimics the two things Vercel does for us in production: clean URLs (/faq -> faq.html)
-// and the /recipe/:shareId route. The recipe route renders the real page template with a
-// built-in sample recipe, so you can check its design without a Supabase key. To preview
-// against live data use `vercel dev` instead.
+// and the /recipe/:shareId route. The recipe route runs the real page with the sample
+// recipes below (/recipe/demo, /recipe/simple, and any other id is a link that no longer
+// works), so you can check its design without a Supabase key. To preview against live data
+// use `vercel dev` instead.
 import http from 'node:http';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -21,13 +22,13 @@ const MIME = {
   '.json': 'application/json', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.txt': 'text/plain', '.xml': 'application/xml',
 };
 
-const SAMPLE = {
-  recipe_data: {
+/** The recipe page, and the short page a simple recipe gets, by the id in the address. */
+const SAMPLES = {
+  demo: {
     name: 'Creamy Carbonara',
     description: 'Al dente pasta in a rich, savoury sauce made from eggs and cheese, balanced with crispy pancetta.',
-    totalTimeMinutes: 25, difficultyLevel: 'easy', servings: 2, calories: 640, protein_g: 32,
-    authorType: 'jc', cuisineType: 'Italian', dietType: 'omnivore', allergenInfo: ['Eggs', 'Dairy', 'Gluten'],
-    requiredEquipment: ['large pan', 'pot'],
+    totalTimeMinutes: 25, difficultyLevel: 'easy', servings: 2,
+    cuisineType: 'Italian', requiredEquipment: ['large pan', 'pot'],
     ingredients: [
       { name: 'spaghetti', quantity: 200, unit: 'g' },
       { name: 'pancetta', quantity: 100, unit: 'g', preparation: 'diced' },
@@ -42,17 +43,36 @@ const SAMPLE = {
       { description: 'Tip the drained pasta into the pan with the pancetta, pour over the egg mixture and toss quickly, adding splashes of pasta water until glossy. Serve straight away.' },
     ],
   },
-  owner_username: 'julius',
-  thumbnail_url: null,
+  simple: {
+    simple: true,
+    name: 'Cheesy scrambled eggs on toast',
+    totalTimeMinutes: 5, servings: 1,
+    ingredients: [
+      { name: 'eggs', quantity: 2 },
+      { name: 'cheddar', quantity: 'a handful', preparation: 'grated' },
+      { name: 'bread', quantity: 2, unit: 'slices' },
+      { name: 'oil', quantity: 1, unit: 'tsp' },
+      { name: 'salt', quantity: 'a pinch' },
+      { name: 'black pepper', quantity: 'a pinch' },
+    ],
+    instructions: [
+      { description: 'Put 2 slices of bread in the toaster.' },
+      { description: 'Beat 2 eggs with a pinch of salt and pepper.' },
+      { description: 'Stir them in an oiled pan on a low heat until just set.', timer: 2 },
+      { description: 'Stir in a handful of grated cheddar.' },
+      { description: 'Pile it on the toast.' },
+    ],
+  },
 };
 
-// The recipe function talks to Supabase; here we answer those calls with the sample above.
+// The recipe function talks to Supabase; here we answer those calls with the samples above.
 process.env.SUPABASE_SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || 'preview';
 const realFetch = globalThis.fetch;
 globalThis.fetch = async (url, opts) => {
   if (String(url).includes('supabase.co')) {
-    if (String(url).includes('track_share_view')) return new Response('{}', { status: 200 });
-    return new Response(JSON.stringify(SAMPLE), { status: 200, headers: { 'content-type': 'application/json' } });
+    const sample = SAMPLES[JSON.parse(opts.body).p_share_id];
+    const share = sample ? { recipe_data: sample, owner_username: 'julius', thumbnail_url: null } : null;
+    return new Response(JSON.stringify(share), { status: 200, headers: { 'content-type': 'application/json' } });
   }
   return realFetch(url, opts);
 };
@@ -106,6 +126,6 @@ http.createServer((req, res) => {
   console.log('Just Cooked preview');
   console.log('  This computer:  http://localhost:' + PORT);
   lan.forEach((ip) => console.log('  Your phone:     http://' + ip + ':' + PORT + '   (same Wi-Fi)'));
-  console.log('  Recipe page:    http://localhost:' + PORT + '/recipe/demo');
+  console.log('  Recipe pages:   http://localhost:' + PORT + '/recipe/demo and /recipe/simple');
   console.log('Press Ctrl+C to stop.');
 });

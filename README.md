@@ -32,7 +32,10 @@ css/site.css          Design system: tokens from the V1.2c rebrand spec, compone
 js/site.js            Nav, reveals, Next Meal story, dusk tint, FAQ/TOC helpers
 js/scene.js           Three.js scene (lazy-loaded by site.js on the home page only)
 js/star.js            The shooting star: a GPU particle trail and a flare head on their own canvas
-api/recipe/[shareId].js   Vercel function that renders a shared recipe
+api/recipe/[shareId].js   Vercel function behind a shared recipe's link
+api/recipe/_recipe.js     How a recipe is read (its time, amounts, who it is by), by the app's own rules
+api/recipe/_pages.js      The recipe page and the short page as HTML
+css/recipe.css js/recipe.js   Their look, and what they do in the browser
 assets/screens/       Screen-only crops used as 3D phone textures
 assets/shots/         Framed phone shots (560w / 980w WebP) used as fallbacks
 assets/*.png          Raw app screenshots (source for the two folders above)
@@ -124,6 +127,7 @@ node scripts/preview.mjs
 ```
 
 Then open http://localhost:4173. The script also prints an address for your phone on the
-same Wi-Fi, and serves a sample recipe at `/recipe/demo`. It mirrors what Vercel does in
-production (clean URLs and the recipe route) with no dependencies. To run the recipe route
-against live data use `vercel dev` with `SUPABASE_SERVICE_ROLE_KEY` set.
+same Wi-Fi, and serves two sample recipes: `/recipe/demo` (the recipe page) and
+`/recipe/simple` (the short page). It mirrors what Vercel does in production (clean URLs
+and the recipe route) with no dependencies. To run the recipe route against live data use
+`vercel dev` with `SUPABASE_SERVICE_ROLE_KEY` set.

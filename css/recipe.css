@@ -1,0 +1,206 @@
+/* ==========================================================================
+   The shared recipe pages (made by api/recipe/_pages.js): the app's recipe
+   page, white cards on notebook paper (body.full), and the short page a simple
+   recipe gets, one paper card on a violet night (body.simple). The colours,
+   sizes and shadows are the app's own, so a dish looks the same in both.
+   ========================================================================== */
+
+:root {
+  --ink: #1A1815;
+  --ink-body: #3A342E;
+  --paper: #FFFDF8;
+  --orange: #E94B1F;
+  --orange-soft: #FBE3D2;
+  --orange-ink: #7A2410;
+  --violet: #5B3A9E;
+  --violet-ink: #3A2172;
+  --violet-tile: #F3ECFF;
+  --night: #12082A;
+  --on-night: #F4EEFF;
+
+  --row-line: rgba(26, 24, 21, 0.07);
+  --part-line: rgba(26, 24, 21, 0.08);
+  --shadow-card: 0 10px 22px rgba(60, 44, 20, 0.16);
+  --shadow-tile: 0 3px 6px rgba(60, 44, 20, 0.1);
+
+  --edge: 16px; /* between the cards and the side of the screen */
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { min-height: 100vh; color: var(--ink); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 500; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+body.full { background: #F1E7D3; }
+body.simple { background: var(--night); }
+img, svg { display: block; flex: none; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; }
+h1, dd, li { overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.simple :focus-visible { outline-color: var(--on-night); }
+.spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* --- The ground: notebook paper, or the night --- */
+
+.ground { position: fixed; inset: 0 0 auto; height: 100vh; height: 100lvh; z-index: -1; pointer-events: none; }
+.full .ground {
+  background:
+    linear-gradient(90deg, transparent 51.4px, rgba(215, 150, 122, 0.32) 51.4px 52.7px, transparent 52.7px),
+    repeating-linear-gradient(transparent 0 24.9px, rgba(194, 164, 123, 0.26) 24.9px 26px) 0 11px,
+    linear-gradient(#FCF8F0, #F1E7D3);
+}
+.simple .ground {
+  background:
+    radial-gradient(max(300px, 40vw) max(300px, 40vw) at 80% 8%, rgba(185, 154, 242, 0.26), transparent),
+    radial-gradient(max(340px, 45vw) max(260px, 45vh) at 8% 12%, rgba(126, 84, 214, 0.42), transparent),
+    radial-gradient(max(360px, 45vw) max(300px, 45vh) at 104% 78%, rgba(196, 92, 168, 0.26), transparent),
+    radial-gradient(max(300px, 40vw) max(220px, 40vh) at 30% 104%, rgba(72, 58, 170, 0.34), transparent),
+    linear-gradient(170deg, #2F1759, #22103F 46%, var(--night));
+}
+.simple .ground::after { content: ''; position: absolute; inset: 0; background: url('/assets/stars-a.svg') center / cover no-repeat; opacity: 0.5; }
+
+/* --- The page and its top row --- */
+
+.page { max-width: 560px; margin: 0 auto; padding: 10px max(var(--edge), env(safe-area-inset-right)) 130px max(var(--edge), env(safe-area-inset-left)); }
+.top { position: relative; display: flex; align-items: center; gap: 8px; }
+.brand { min-width: 0; margin-right: auto; padding: 8px 8px 8px 0; }
+.brand img { width: auto; max-width: 100%; height: 22px; object-fit: contain; object-position: left; }
+.simple .brand img { filter: brightness(0) invert(1); }
+
+.chip, .round { display: inline-flex; align-items: center; justify-content: center; flex: none; height: 40px; border: 1px solid rgba(26, 24, 21, 0.12); border-radius: 20px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow-tile); }
+.chip { padding: 0 14px; color: var(--orange-ink); font-size: 14px; font-weight: 800; }
+.round { width: 40px; }
+.simple :is(.chip, .round) { border-color: rgba(226, 210, 255, 0.16); background: rgba(255, 255, 255, 0.06); color: var(--on-night); box-shadow: none; }
+.copied:not(:empty) { position: absolute; top: 48px; right: 0; z-index: 2; padding: 6px 12px; border-radius: 10px; background: var(--ink); color: var(--paper); font-size: 13px; font-weight: 700; }
+
+/* --- The cards of the recipe page --- */
+
+.card { margin-top: 12px; padding: 14px 16px; border: 1px solid rgba(26, 24, 21, 0.14); border-radius: 20px; background: #FFFFFF; box-shadow: var(--shadow-card); }
+
+.picture {
+  height: 250px; margin-top: 10px; border-radius: 24px; overflow: hidden; box-shadow: 0 12px 24px rgba(60, 44, 20, 0.18);
+  background:
+    radial-gradient(36.6% 52.4% at 50% 50%, rgba(255, 255, 255, 0.18), transparent),
+    radial-gradient(52.8% 75.6% at 24% 28%, var(--light-1), transparent),
+    radial-gradient(51.7% 74% at 79.9% 34%, var(--light-2), transparent),
+    radial-gradient(46.1% 66% at 48% 86%, var(--light-3), transparent),
+    var(--ground);
+}
+.picture img { width: 100%; height: 100%; object-fit: cover; }
+
+.title { position: relative; margin: -30px 8px 0; } /* rides up over the picture's foot */
+h1 { font-size: 24px; font-weight: 800; line-height: 28px; letter-spacing: -0.6px; }
+.by { margin-top: 3px; color: var(--orange-ink); font-size: 14px; font-weight: 700; line-height: 18px; }
+.shared-by { margin-top: 2px; color: var(--ink-body); font-size: 12px; line-height: 16px; }
+
+.facts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--part-line); }
+.facts li { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 700; line-height: 20px; }
+.facts svg { color: var(--orange); }
+.facts .serves { gap: 8px; margin-left: auto; color: var(--ink-body); font-size: 13px; font-weight: 600; }
+.serves b { color: var(--ink); font-size: 16px; font-weight: 800; }
+
+.label { color: var(--orange-ink); font-size: 11px; font-weight: 800; line-height: 14px; letter-spacing: 1.2px; text-transform: uppercase; }
+.description { margin-top: 6px; font-size: 15px; font-style: italic; line-height: 23px; white-space: pre-line; }
+
+.details { display: grid; grid-template-columns: 1fr 1fr; margin-top: 2px; }
+.details div { padding: 10px 0 4px; }
+.details div + div { padding-left: 14px; border-left: 1px solid var(--part-line); }
+dt { color: var(--ink-body); font-size: 11px; font-weight: 700; line-height: 14px; letter-spacing: 1px; text-transform: uppercase; }
+dd { margin-top: 2px; font-size: 15px; font-weight: 800; line-height: 20px; }
+
+.heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.heading h2, .lock h3 { font-size: 19px; font-weight: 800; line-height: 23px; letter-spacing: -0.4px; }
+.heading p { color: var(--ink-body); font-size: 13px; font-weight: 700; line-height: 17px; }
+
+.ingredients label { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 6px 0; border-top: 1px solid var(--row-line); color: var(--ink-body); font-size: 16px; line-height: 20px; cursor: pointer; }
+.ingredients b { color: var(--ink); font-weight: 700; }
+.ingredients input { appearance: none; flex: none; width: 24px; height: 24px; border: 2px solid rgba(26, 24, 21, 0.3); border-radius: 7px; background: var(--paper); cursor: pointer; }
+.ingredients input:checked { border-color: var(--orange); background: var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' fill='none' stroke='%23FFF8F0' stroke-width='56' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M416 128L192 384l-96-96'/%3E%3C/svg%3E") center / 16px no-repeat; }
+.ingredients input:checked + span, .ingredients input:checked + span b { color: rgba(26, 24, 21, 0.45); text-decoration: line-through; }
+
+.steps li { display: flex; align-items: flex-start; gap: 12px; padding: 11px 0; border-top: 1px solid var(--row-line); }
+.steps p { flex: 1; min-width: 0; font-size: 15px; font-weight: 600; line-height: 21px; }
+.number { flex: none; width: 28px; height: 28px; border-radius: 10px; background: var(--orange-soft); color: var(--orange-ink); font-size: 14px; font-weight: 800; line-height: 28px; text-align: center; }
+.time { flex: none; color: var(--ink-body); font-size: 12px; font-weight: 700; line-height: 21px; }
+.cut p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; line-clamp: 5; overflow: hidden; -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+
+/* The steps kept for the app: drawn out of focus under a lock that says where they are.
+   When the first step is the only one there is nothing to draw, and the lock stands alone. */
+.kept { position: relative; margin: 0 -16px -14px; padding: 0 16px; border-radius: 0 0 19px 19px; overflow: hidden; }
+.kept .steps { height: 230px; filter: blur(6px); pointer-events: none; -webkit-user-select: none; user-select: none; }
+.lock { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px 24px; background: linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.92) 42%, #FFFFFF 78%); text-align: center; }
+.lock:first-child { position: static; padding-bottom: 28px; background: none; }
+.lock-tile { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 12px; border-radius: 14px; background: var(--orange-soft); color: var(--orange-ink); }
+.lock h3 { max-width: 15em; text-wrap: balance; }
+.lock p { margin-top: 6px; color: var(--ink-body); font-size: 14px; line-height: 20px; text-wrap: balance; }
+
+/* --- The orange button, held at the foot of a phone's screen --- */
+
+.fire { display: flex; align-items: center; justify-content: center; gap: 8px; height: 56px; padding: 0 22px; border-top: 1px solid rgba(255, 255, 255, 0.3); border-radius: 999px; background: linear-gradient(#FF8A52, #F2602F 60%, #D23E18); color: #FFF8F0; font-size: 17px; font-weight: 600; letter-spacing: -0.1px; box-shadow: 0 8px 20px rgba(233, 75, 31, 0.32); transition: transform 0.12s; }
+.fire:active { transform: scale(0.97); }
+.get { position: fixed; inset: auto 0 0; z-index: 1; padding: 18px var(--edge) max(16px, env(safe-area-inset-bottom)); background: linear-gradient(rgba(243, 234, 216, 0), #F3EAD8 22%); pointer-events: none; }
+.simple .get { background: linear-gradient(rgba(18, 8, 42, 0), var(--night) 26%); }
+.get .fire { max-width: 528px; margin: 0 auto; pointer-events: auto; }
+
+/* --- The short page --- */
+
+.short { padding: 18px 18px 10px; border: 0; border-radius: 24px; background: var(--paper); box-shadow: 0 18px 36px rgba(8, 3, 20, 0.5); }
+/* The minutes sit beside the title, and go under it when a long word needs the whole row. */
+.short .head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.short .head div { flex: 1 1 0; max-width: 100%; }
+.short h1 { overflow-wrap: break-word; }
+.short .by { margin-top: 4px; color: var(--violet); font-size: 13px; line-height: 17px; }
+.short .shared-by { margin-top: 0; font-size: 13px; font-weight: 600; line-height: 17px; }
+.about { flex: none; padding: 6px 10px; border-radius: 12px; background: var(--violet-tile); color: var(--violet-ink); font-size: 13px; font-weight: 800; line-height: 17px; }
+.short section { margin-top: 14px; padding-top: 14px; border-top: 1.5px dashed rgba(26, 24, 21, 0.2); }
+.short h2 { color: var(--ink-body); font-size: 12px; font-weight: 700; line-height: 15px; letter-spacing: 1.4px; text-transform: uppercase; }
+.things { display: grid; grid-template-columns: repeat(var(--per-row), minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.things li { padding: 10px; border: 1px solid rgba(88, 58, 154, 0.2); border-radius: 14px; background: var(--violet-tile); }
+.things b, .things span { display: block; }
+.things b { font-size: 15px; font-weight: 800; line-height: 19px; }
+.things span { margin-top: 1px; color: var(--ink-body); font-size: 13px; font-weight: 600; line-height: 17px; }
+.cupboard { margin-top: 8px; color: var(--ink-body); font-size: 13px; line-height: 18px; }
+.short .steps { margin-top: 4px; }
+.short .steps li { padding: 8px 0; border: 0; }
+.short .steps p { font-size: 16px; font-weight: 500; line-height: 22px; }
+.short .number { border-radius: 50%; background: #1D0F38; color: var(--on-night); }
+.short .steps .wait { display: flex; align-items: center; gap: 5px; margin-top: 3px; color: var(--violet); font-size: 13px; font-weight: 800; line-height: 17px; }
+
+/* --- The foot of the page, and the page for a link that does not work --- */
+
+.foot { margin-top: 48px; color: var(--ink-body); font-size: 13px; text-align: center; }
+.foot-tag { max-width: 16ch; margin: 0 auto 8px; color: var(--ink); font-size: 28px; font-weight: 800; line-height: 1.08; letter-spacing: -0.8px; }
+.foot-tag em { color: var(--orange); font-style: normal; }
+.foot p a { color: var(--orange-ink); font-weight: 700; }
+.stores { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
+.store { display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 8px 16px 8px 14px; border: 1px solid #E0D5C2; border-radius: 14px; background: #FBF6EC; color: var(--ink); line-height: 1.05; text-align: left; }
+.store--apple { border-color: var(--ink); background: var(--ink); color: #FFFFFF; }
+.store svg { width: 22px; height: 22px; }
+.store small { display: block; font-size: 9px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.75; }
+.store strong { display: block; font-size: 15px; font-weight: 700; }
+.foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; margin-top: 18px; font-weight: 600; }
+.foot-links a { padding: 6px 0; }
+.legal { margin-top: 10px; font-size: 11px; text-wrap: balance; }
+.simple .foot { color: rgba(232, 222, 255, 0.72); }
+.simple .foot-tag { color: var(--on-night); }
+.simple .foot-tag em { color: #FF8A52; }
+.simple .foot p a { color: var(--on-night); }
+
+.message { max-width: 420px; margin: 14vh auto 0; padding: 32px 24px; text-align: center; }
+.message p { margin: 8px 0 22px; color: var(--ink-body); font-size: 15px; line-height: 22px; text-wrap: balance; }
+
+/* --- A wide screen: the dish stays in view beside its ingredients and method --- */
+
+@media (min-width: 960px) {
+  .page { padding-top: 20px; padding-bottom: 40px; }
+  .full .page { max-width: 1080px; }
+  .simple .page { max-width: 512px; }
+  .get, .simple .get { position: static; padding: 16px 0 4px; background: none; }
+  .get .fire { max-width: none; }
+  .full .spread { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 24px; align-items: start; }
+  .lead { position: sticky; top: 20px; display: flex; flex-direction: column; }
+  .lead > .card:not(.title) { order: 1; } /* the button comes straight after the title */
+  .picture { height: 300px; margin-top: 12px; } /* level with the ingredients beside it */
+}
+
+@media (prefers-reduced-motion: reduce) { .fire { transition: none; } }
