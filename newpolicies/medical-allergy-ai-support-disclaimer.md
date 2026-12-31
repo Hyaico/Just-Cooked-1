@@ -1,159 +1,127 @@
 # Medical, Allergy, AI & Support Disclaimer
 
-_Last updated: 11 June 2026_
+_Last updated: 31 December 2026_
 
-This Medical, Allergy, AI & Support Disclaimer ("**Disclaimer**") applies to your use of the **Just Cooked™** mobile application and related websites, services and features (together, the "**App**" or "**Service**"), operated by **Hyaico Ltd** ("**Hyaico**", "**we**", "**us**", "**our**").
+This page says what **Just Cooked™** can and cannot do for your health and safety. It is part of our **Terms of Use**, and it comes from **Hyaico Ltd** ("**we**", "**us**", "**our**").
 
-This Disclaimer forms part of and is incorporated into our **Terms of Use**, and should be read together with our **Privacy Policy** and **Cookie & Tracking Policy**. If you do not agree with this Disclaimer, you must not use the App.
+**The short version**
 
----
-
-## 1. No medical, nutritional or professional advice
-
-The App is a consumer cooking and food-support tool intended for **general information, inspiration and comfort only**.
-
-Nothing in the App (including recipes, suggestions, nutritional information, support tools or AI-generated content) is:
-
-- Medical advice
-- Nutritional or dietary advice
-- Psychological, psychiatric or therapeutic advice or treatment
-- Professional health, fitness or wellness advice
-- A substitute for consultation with a doctor, dietitian, allergist, therapist or other qualified professional
-
-You must not rely on the App to diagnose, treat, cure or prevent any disease, allergy or medical or mental-health condition. Always consult a qualified professional before making significant changes to your diet, or if you have concerns about allergies, intolerances, medical conditions, medication interactions, or your physical or mental health.
+- The app is not a doctor, a dietitian or a therapist, and it is not an emergency service.
+- **If you have an allergy, read every ingredient and every label, every time.** That includes meals the app made with your allergies set.
+- A computer writes the recipes, and it can be wrong.
+- Recipes from other people are not checked by us.
+- Calories and protein are estimates.
+- If someone is in danger, call your local emergency number. Do not wait for the app.
 
 ---
 
-## 2. Support and wellbeing features
+## 1. Not medical advice
 
-The App includes optional features intended to provide comfort and practical structure in difficult food moments, for example a panic tool with breathing exercises, an ambient meditation player, gentle display settings and signposting to third-party helplines (together, the "**Support Features**").
+Just Cooked is for everyday cooking and for making food feel easier. Nothing in it is medical, nutrition, mental health or fitness advice, and it does not find, treat, cure or prevent any illness.
 
-### 2.1 Not therapy, treatment or diagnosis
-
-The Support Features are general wellbeing tools. They do not provide psychological or psychiatric assessment, screening, therapy, counselling, treatment or diagnosis of any kind.
-
-The App may adjust which features, figures or content are displayed based on answers you choose to give. This is a presentation choice intended to make the App more comfortable to use. **It is not a screening, assessment or diagnosis of any condition, and you should not interpret it as one.**
-
-### 2.2 Not a crisis or emergency service
-
-The App does not monitor you, does not detect crises or emergencies, does not send alerts, and never contacts anyone (including your emergency contacts) automatically or on your behalf.
-
-If you are in crisis, at risk of harming yourself, or in any emergency, **do not rely on the App**. Contact your local emergency services or a qualified crisis service immediately.
-
-### 2.3 Helpline directory
-
-Any helpline details shown in the App are provided for convenience only. The organisations listed are independent of Hyaico: we are not affiliated with them, do not endorse them, and are not responsible for their availability, response times, quality, confidentiality or advice. Telephone numbers, opening hours and services can change without notice, may contain errors, and the directory is not complete or available for every country.
-
-If a listed number does not work, or you need urgent help, contact your local emergency services or look up a current number from an official source.
-
-### 2.4 Emergency contacts
-
-The emergency contacts feature simply stores details of people **you** choose, so the App can display them and start a call **you** decide to make. Calls are placed through your phone's normal dialler; we are not party to, and do not monitor or record, any call. You are responsible for choosing appropriate contacts, ensuring they have agreed to be listed, and keeping their details up to date. We cannot guarantee that any contact will be reachable or able to help.
-
-### 2.5 Breathing and meditation content
-
-Breathing exercises and meditation audio are general relaxation content only and are not medical or therapeutic interventions. Stop using them if you feel unwell, dizzy, short of breath or more distressed, and seek appropriate help. If you have a respiratory, cardiac or other condition affected by breathing exercises, consult a professional before using them.
-
-### 2.6 Eating and mental health
-
-If your relationship with food is affecting your health or daily life, please consider speaking to a doctor or another qualified professional. The App can sit alongside professional support; it is not a substitute for it.
+Speak to a doctor, a dietitian or another professional before you make a big change to how you eat, or if you are worried about your health. That matters even more if you are pregnant, have a health condition such as diabetes or kidney disease, take medicine that food can affect, or are cooking for a baby, an older person or someone who is ill. If a professional tells you something different from the app, follow the professional.
 
 ---
 
-## 3. Allergies, intolerances and dietary restrictions
+## 2. Allergies and special diets
 
-### 3.1 Your responsibility
+When you tell us about an allergy or a diet, we leave those foods out as well as we can, and we check each meal the app makes before you see it. **That is a help. It is not a guarantee, and it is not a safety system.** Things that can still go wrong:
 
-If you have food allergies, intolerances or other dietary restrictions, **you are solely responsible** for:
+- an ingredient can contain something you would not expect
+- the same food from another brand can have different ingredients, and brands change their recipes
+- traces can get in at the factory, in the shop or in your kitchen
+- our lists of foods to avoid cover common foods, not every food in the world.
 
-- Checking every ingredient, product label and allergen statement before buying, preparing or consuming food
-- Avoiding ingredients and products that may trigger a reaction
-- Considering cross-contamination risks (shared equipment, surfaces, oil)
-- Verifying the safety and suitability of any recipe, ingredient or product for your circumstances
+**So please always:**
 
-You must **not** rely on the App to detect all possible allergens or cross-contamination, guarantee that a recipe or ingredient is safe for you, or replace professional allergy testing or management. If in doubt, **do not consume it** and consult a medical professional.
+1. Read every ingredient in the recipe before you start.
+2. Read the label on every packet, every time, including the "may contain" line.
+3. Keep surfaces, pans and tools clean, and keep foods apart.
+4. If you are not sure, do not eat it.
 
-### 3.2 Optional allergy and dietary fields
-
-The App may let you enter allergies, intolerances and dietary preferences, which we use to try to filter and adapt recipes. However, we **cannot guarantee** that all allergens will be correctly identified, removed or substituted, that AI-generated recipes or ingredient lists will be accurate, complete or current, or that every brand, product variant or cross-contamination risk will be recognised. Treat the App as a **support tool only**, never as a safety system or allergen detection device.
-
----
-
-## 4. Food safety and preparation
-
-You are solely responsible for storing, handling and preparing food safely, following hygiene practices, cooking food thoroughly to safe temperatures, avoiding cross-contamination, and complying with applicable food safety guidance in your country.
-
-We do not guarantee that any recipe or suggestion uses safe cooking times, temperatures or methods, reflects best practice for all regions, or is suitable for vulnerable individuals (for example pregnant people, young children, elderly or immunocompromised individuals). If unsure, follow trusted food safety guidance or consult a professional.
+If you may be having an allergic reaction, use your medicine if you have been given some, and call your local emergency number. Do not use the app.
 
 ---
 
-## 5. AI-generated recipes and suggestions
+## 3. Recipes the app makes
 
-The App uses artificial intelligence ("**AI**") to generate or adapt recipes, meal ideas and related content ("**AI Content**"). You acknowledge and agree that:
+OpenAI's AI models write these recipes. They can be wrong, even when they read well: an amount, a time, a temperature, a missing step, a missing warning, or whether something contains an allergen. They do not know your medical history.
 
-1. **AI Content may be inaccurate or incomplete.** It may contain incorrect ingredients, quantities, times, temperatures or steps, and may omit important warnings or allergen information.
-2. **AI Content is not tailored or guaranteed to be suitable for your health.** AI has no access to your medical history or clinical context and is not a healthcare professional.
-3. **AI may "hallucinate" or invent details.** Plausible-sounding output can be wrong. Never assume AI Content is correct or safe without independent verification.
-4. **You must verify AI Content before use.** Check ingredients, steps and times, adjust for your own equipment and needs, and do not rely on AI Content where safety or health are critical.
-
-We are not responsible for any harm, loss or damage arising from your reliance on AI Content, except where we cannot legally exclude or limit liability.
+Read the recipe through first. If something looks wrong, do not cook it, and please report it on the recipe so that we can fix it.
 
 ---
 
-## 6. Ingredient recognition and image analysis
+## 4. Recipes from other people
 
-The App may let you upload photos of food, ingredients, receipts or packaging for analysis by image recognition systems. Image recognition may **misidentify** items or fail to detect foods or labels; text (including allergen and nutrition labels) may be read or interpreted incorrectly; and image quality, lighting, angle and obstructions significantly affect results. We do not guarantee that image analysis will detect allergens, contaminants or harmful substances.
+Friends and other members can share recipes, and anyone can open a recipe from a link. **We do not write or check these recipes.** The app warns you when a recipe from a member's post seems to hold something you told us you cannot have. It only knows common foods, though, and the member may have left something out. A recipe you open from a link may show no warning at all.
 
-Image recognition is a convenience feature only. Always read the actual packaging and ingredient lists yourself, check any allergen or "may contain" warnings, and follow official manufacturer and regulator guidance.
-
----
-
-## 7. Nutritional information and health goals
-
-Any nutritional information, calorie counts, macronutrient estimates, targets or health-related insights provided by the App are **approximations only**, derived from standardised data sources, assumptions or AI estimates, and are not tailored to your physiology, metabolism or medical situation.
-
-They are **not** a substitute for professional dietary advice or medical nutrition therapy, and are not guaranteed to be accurate, complete or suitable for specific conditions (for example diabetes, kidney disease or eating disorders).
-
-The App lets you hide calorie and protein figures. Whether shown or hidden, any figures remain estimates for general information only. If you have specific health goals or conditions, consult a qualified doctor or dietitian; do not make major dietary changes based solely on the App.
+If someone says that a dish is safe for your allergy, check it yourself anyway.
 
 ---
 
-## 8. No emergency or critical use
+## 5. Food safety
 
-The App is not designed or intended for emergency situations of any kind, including medical emergencies, severe allergic reactions, mental-health crises, critical allergy management or life-sustaining dietary regimes.
-
-If you are experiencing a medical emergency or serious allergic reaction (for example anaphylaxis), or you are in crisis, **do not use the App**. Seek immediate emergency assistance and follow any prescribed emergency plan (such as using an auto-injector if prescribed).
+Storing, preparing and cooking food safely is up to you. Follow the advice on the packet and from your country's food safety authority. Make sure food is cooked all the way through, keep raw and cooked food apart, and do not eat something because the app still lists it: trust the date on the packet and your own senses. The dates in your kitchen list are reminders, not a promise that food is good to eat.
 
 ---
 
-## 9. Limitation of liability (summary)
+## 6. Photos, receipts, your voice and barcodes
 
-Nothing in this Disclaimer excludes or limits any liability that cannot be excluded or limited under applicable law (including liability for death or personal injury caused by our negligence, or for fraud).
+The app can read food from a photo, a receipt, your voice or a barcode. It can mistake one food for another, or miss one. Please check the list before you use it.
 
-Subject to that, we do **not** accept responsibility for any injury, illness, allergic reaction, adverse physical or mental-health event, loss or damage arising directly or indirectly from:
+What you see after scanning a barcode comes from **Open Food Facts**, a free food list written by the public. It can be wrong, out of date or incomplete, and that includes its numbers. The packet in your hand is always right.
 
-- Your reliance on recipes, AI Content, ingredient recognition, nutritional information, Support Features or helpline details in the App
-- Your failure to check ingredients, packaging, allergen warnings or food safety guidance
-- Your failure to seek appropriate medical, dietary or mental-health advice
-- The actions, availability or advice of any third-party helpline, organisation or emergency contact
-
-To the maximum extent permitted by law, any liability we do have is subject to the limitations and caps in our **Terms of Use**. You are responsible for your own decisions about what to buy, cook and eat, and about seeking help.
+**Never use a photo or a barcode to find out whether something is safe for an allergy.**
 
 ---
 
-## 10. Governing law
+## 7. Calories, protein and weight
 
-This Disclaimer, and any non-contractual obligations arising in connection with it, is governed by the laws of **England and Wales**, subject to any mandatory protections of the laws of your country of residence if you are a consumer. Disputes are dealt with as set out in our **Terms of Use**.
+Every number in the app is an estimate, from standard tables, from a computer or from what members of the public typed. They are not made for your body or your health, and they are not a diet plan.
+
+- The app does not work out a calorie number for anyone under 18.
+- You can hide the numbers whenever you like.
+- **If you have, or have had, an eating disorder, please talk to your doctor or care team before you use Macros, targets or weight check-ins.** The app may hide these tools or show less because of what you tell us. That is to make it more comfortable. It is not a diagnosis.
+- If counting makes you feel worse, stop, and speak to someone you trust or a professional.
 
 ---
 
-## 11. Contact us
+## 8. The Support tools
 
-> Hyaico Ltd
+Eat Now, Fakeaway, Safe space, Eating rhythm and the other Support tools are there for comfort and to make food a little easier. They are not therapy, treatment or a test, and nobody watches how you are doing.
+
+- **Safe space** has breathing, calm sounds and the people you choose to add. Stop the breathing if you feel dizzy, short of breath or worse. If you have a heart or breathing condition, ask a doctor first.
+- **The people you add** are only reached when you tap to call or text them. The app never contacts anyone by itself, and we cannot promise that they will answer.
+- **Meal reminders** can arrive late or not at all. Do not rely on them for medicine or for a condition that needs you to eat at set times.
+- **Fakeaway** meals are our own home-made versions. They are not made, checked or approved by any restaurant, and their ingredients can be different from the real dish. That matters if you have an allergy.
+
+**Other organisations.** Older versions of the app list helplines, and some guides on our website link to other organisations that offer help. We do not run them, and their numbers and opening hours can change. If a number does not work, look on their own website.
+
+---
+
+## 9. Emergencies
+
+Just Cooked is not made for emergencies. It does not watch over you, cannot tell if you are in danger, and does not call anyone for you.
+
+If you or someone else is in danger, is having a serious allergic reaction or may be about to hurt themselves, **call your local emergency number now**.
+
+---
+
+## 10. What we are responsible for
+
+We are responsible for our own mistakes, as section 16 of the **Terms of Use** says. Nothing on this page takes away rights the law gives you, or limits our responsibility for death or injury caused by our carelessness.
+
+You are responsible for what you choose to buy, cook, serve and eat, for checking ingredients and labels, and for getting help from a professional when you need it.
+
+---
+
+## 11. Contact and changes
+
+> Hyaico Ltd  
+> 41 Woodcross Fold  
+> Morley, Leeds  
+> LS27 9JW  
+> United Kingdom  
 > Email: [support@justcooked.app](mailto:support@justcooked.app)
 
----
-
-## 12. Changes to this Disclaimer
-
-We may update this Disclaimer from time to time, for example if we introduce new features, legal or regulatory requirements change, or we need to clarify our position on safety, allergies, AI or support content. When we make material changes, we will update the "Last updated" date and take reasonable steps to draw your attention to them. Continued use of the App after the updated Disclaimer takes effect constitutes acceptance; if you do not agree, stop using the App and delete your account.
+When we change this page, we change the date at the top. If the change is important, we tell you in the app or by email before it starts.
